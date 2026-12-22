@@ -1,16 +1,14 @@
-## Hi there 👋
+# Qingdao Jinwo Machinery
 
-<!--
-**JinwoMachinery/JinwoMachinery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Qingdao Jinwo Machinery Manufacturing Co., Ltd. (KINGWO), established in 2019, specializes in shot blasting, sandblasting and dust collectors. With a 4,800 m² factory, 200 sets annual capacity, Jinwo provides 1,500+ sets of machines and serves 1,000+ customers across 30+ countries, and holds 9 utility model patents. Besides standard products, we also engage in tailored solutions (OEM customization) for our clients worldwide.
 
-Here are some ideas to get you started:
+## Core Products & Solutions
+- [Shot Blasting Machine](https://www.qdjinwo.com/product/shot-blasting-machine.html)
+- [Sandblasting Machine](https://www.qdjinwo.com/product/sandblasting-machine_.html)
+- [Sandblasting Room](https://www.qdjinwo.com/product/sandblasting-room.html)
+- [Dust Collectors](https://www.qdjinwo.com/product/dust-collector.html)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Official Channels
+- Website: https://www.qdjinwo.com
+- LinkedIn: https://www.linkedin.com/company/qingdao-jinwo-machinery-manufacturing-co-ltd/
+- Contact: account@qdjinwo.com
