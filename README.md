@@ -11,4 +11,3 @@ Qingdao Jinwo Machinery Manufacturing Co., Ltd. (KINGWO), established in 2019, s
 ## Official Channels
 - Website: https://www.qdjinwo.com
 - LinkedIn: https://www.linkedin.com/company/qingdao-jinwo-machinery-manufacturing-co-ltd/
-- Contact: account@qdjinwo.com
